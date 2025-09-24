@@ -1,0 +1,36 @@
+:root {
+  --bg: #ffffff;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --table-header: #f1f5f9;
+  --row-divider: #94a3b8;
+  --series-divider: #334155;
+  --btn-bg: #2563eb;
+  --btn-text: #ffffff;
+  --btn-hover: #1d4ed8;
+}
+* { box-sizing: border-box; }
+body { margin: 0; padding: 0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; background: var(--bg); color: var(--text); }
+header { padding: 24px; border-bottom: 1px solid #e5e7eb; background: var(--card); position: sticky; top: 0; z-index: 10; }
+h1 { margin: 0 0 8px; font-size: 28px; }
+.sub { color: #64748b; font-size: 14px; }
+.actions { margin-top: 12px; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.btn { display: inline-block; padding: 10px 14px; border-radius: 8px; background: var(--btn-bg); color: var(--btn-text); text-decoration: none; font-weight: 600; border: 1px solid #1e40af; }
+.btn:hover { background: var(--btn-hover); }
+main { max-width: 1280px; margin: 0 auto; padding: 16px 24px 48px; }
+.card { background: var(--card); border: 1px solid #e5e7eb; border-radius: 12px; padding: 0; }
+.scroll-wrap { overflow: auto; border-radius: 12px; }
+table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 14px; }
+thead th { position: sticky; top: 76px; background: var(--table-header); text-align: left; padding: 10px; border-bottom: 2px solid var(--series-divider); z-index: 3; }
+tbody td { padding: 10px; border-bottom: 1px solid var(--row-divider); }
+tr.series-gap td { border-top: 10px solid var(--series-divider); }
+tr.home-row td { color: var(--muted); }
+.opp-chip { display: inline-flex; align-items: center; gap: 6px; padding: 2px 8px; border-radius: 999px; border: 1px solid rgba(0,0,0,0.08); background: #ffffffcc; }
+.opp-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--opp-chip-color); box-shadow: 0 0 0 2px rgba(0,0,0,0.05) inset; }
+/* Sticky first column */
+tbody td:first-child, thead th:first-child { position: sticky; left: 0; background: inherit; z-index: 2; }
+thead th:first-child { z-index: 4; }
+/* Checkbox styling */
+.chk { display: flex; align-items: center; gap: 6px; }
+input[type="checkbox"] { width: 16px; height: 16px; }
